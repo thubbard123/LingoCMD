@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LingoProject flattenSnippets="false" TargetLanguage="es" xml:lang="es" SourceLanguage="en-us" FileFormatVersion="6" CreatedInVersion="12">
+    <ProjectFile Source="Target/Flare.flprj" Target="Target/Flare.flprj" />
+</LingoProject>
